@@ -1,6 +1,6 @@
 # Naming guide for new RO parts.
 
-## Engines
+## Rocket Engines
 * title - this should simply be the name/code of the engine, followed by "Series" if it's a part for a number of similar engines
 * manufacturer - this should be the name of the real life manufacturer of the engine.
 * description - There will be a prefacing line (followed by a newline) in the description, covering the intended pressure regime and the time period and time-period-relative TWR. after this there should be a general sentence or two describing the engine and it's use. description should also say the minimum stage diameter [at the end?],when applicable.
@@ -25,4 +25,5 @@ or
     %description = 1980s medium TWR, atmospheric and vacuum use. min stage diameter 2.4m\n
         The RD-0120 is a fuel-rich staged combustion engine developed to power the core stage of the Energia launcher. 
 	
-	
+## Jet Engines
+ STUB	
