@@ -9,11 +9,20 @@
     
  	%title = RL10 Series
  	%manufacturer = Pratt & Whitney
-	%description = Hydrolox restartable expander-cycle vacuum engine used in countless applications.
+	%description = 1960s to present, low-medium TWR, vacuum use, min stage diameter 1.5m\n
+        .Hydrolox restartable expander-cycle vacuum engine used in countless applications.
      	Most famous applications include the Centaur upper stage, the S-IV upper stage of the original 
      	Saturn I launcher, and the new Delta Cryogenic Second Stage. 
      	The RL10 uses liquid hydrogen and liquid oxygen (so beware of boiloff); it has very low thrust, but 
      	very high specific impulse, and is designed for beyond-Low-Earth-Orbit applications like launching 
      	satellites to geostationary transfer orbits or to the Moon or other planets. 
-   	However, like all cryogenic engines, boiloff is a serious issue without heat pumps or radiators.   [1.5m]
-`
+    	However, like all cryogenic engines, boiloff is a serious issue without heat pumps or radiators.
+
+or
+
+    %title = RD-0120
+    %manufacturer = KB Khimavtomatika
+    %description = 1980s medium TWR, atmospheric and vacuum use. min stage diameter 2.4m\n
+        The RD-0120 is a fuel-rich staged combustion engine developed to power the core stage of the Energia launcher. 
+	
+	
